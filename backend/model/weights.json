@@ -1,0 +1,32 @@
+{
+  "coefficients": {
+    "perplexity": 0.85,
+    "burstiness": 0.65,
+    "ttr": 0.50,
+    "phrase_count": 1.30,
+    "entropy": 0.40
+  },
+  "bias": -1.60,
+  "feature_stats": {
+    "perplexity_mean": 115.0,
+    "perplexity_std": 85.0,
+    "burstiness_mean": 0.32,
+    "burstiness_std": 0.14,
+    "ttr_mean": 0.63,
+    "ttr_std": 0.10,
+    "entropy_mean": 2.4,
+    "entropy_std": 0.85
+  },
+  "metadata": {
+    "description": "Default weights based on known signal directions. Run model/train.py after labeling data to refine.",
+    "model_type": "logistic_regression",
+    "version": "1.0.0-default",
+    "signal_directions": {
+      "perplexity": "lower perplexity = more AI-like (z-scored and negated before weighting)",
+      "burstiness": "lower CV = more AI-like (z-scored and negated)",
+      "ttr": "lower TTR = more AI-like (z-scored and negated)",
+      "phrase_count": "more AI phrases = more AI-like (raw count)",
+      "entropy": "lower entropy = more AI-like (z-scored and negated)"
+    }
+  }
+}

@@ -1,0 +1,7 @@
+filename,label,source,notes
+human/essay_01.txt,0,synthetic_human,Authentic-voice cooking/chemistry essay
+human/essay_02.txt,0,synthetic_human,Authentic-voice driving/father essay
+human/essay_03.txt,0,synthetic_human,Authentic-voice market/family essay
+ai/essay_01.txt,1,synthetic_ai,AI-voiced essay with explicit AI markers
+ai/essay_02.txt,1,synthetic_ai,AI-voiced environmental science essay
+ai/essay_03.txt,1,synthetic_ai,AI-voiced hospital volunteer essay
